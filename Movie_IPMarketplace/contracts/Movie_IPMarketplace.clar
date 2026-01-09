@@ -435,7 +435,6 @@
         (ok true)
     )
 )
-
 ;; Distribute revenue to co-owners
 (define-public (distribute-revenue (ip-id uint) (total-amount uint))
     (let
