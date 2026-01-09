@@ -148,7 +148,6 @@
 )
 
 ;; Public functions
-
 ;; Register new IP
 (define-public (register-ip 
     (title (string-ascii 100))
