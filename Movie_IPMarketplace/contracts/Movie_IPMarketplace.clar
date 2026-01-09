@@ -403,7 +403,6 @@
         (ok true)
     )
 )
-
 ;; Toggle IP for sale status
 (define-public (toggle-for-sale (ip-id uint))
     (let
