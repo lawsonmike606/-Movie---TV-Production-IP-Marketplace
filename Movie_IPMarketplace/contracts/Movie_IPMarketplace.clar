@@ -465,7 +465,6 @@
         (ok true)
     )
 )
-
 ;; Transfer IP to new owner (gift/transfer without payment)
 (define-public (transfer-ip (ip-id uint) (new-owner principal))
     (let
