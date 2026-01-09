@@ -387,7 +387,6 @@
         (ok true)
     )
 )
-
 ;; Update IP price
 (define-public (update-ip-price (ip-id uint) (new-price uint))
     (let
