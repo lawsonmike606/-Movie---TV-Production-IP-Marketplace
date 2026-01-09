@@ -325,7 +325,6 @@
         (ok offer-id)
     )
 )
-
 ;; Accept offer
 (define-public (accept-offer (offer-id uint))
     (let
