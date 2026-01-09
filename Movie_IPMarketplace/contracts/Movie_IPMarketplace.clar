@@ -204,7 +204,6 @@
         (ok true)
     )
 )
-
 ;; Purchase IP outright
 (define-public (purchase-ip (ip-id uint))
     (let
