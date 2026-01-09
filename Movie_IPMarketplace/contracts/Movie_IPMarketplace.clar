@@ -186,7 +186,6 @@
         (ok ip-id)
     )
 )
-
 ;; Add co-owner to IP
 (define-public (add-co-owner (ip-id uint) (co-owner principal) (share-percentage uint))
     (let
