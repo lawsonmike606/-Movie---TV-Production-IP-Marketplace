@@ -367,7 +367,6 @@
         (ok true)
     )
 )
-
 ;; Cancel offer
 (define-public (cancel-offer (offer-id uint))
     (let
