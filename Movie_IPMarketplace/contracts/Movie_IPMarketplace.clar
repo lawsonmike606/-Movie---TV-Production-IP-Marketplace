@@ -298,7 +298,6 @@
         (ok license-id)
     )
 )
-
 ;; Make offer for IP
 (define-public (make-offer (ip-id uint) (amount uint) (current-time uint))
     (let
